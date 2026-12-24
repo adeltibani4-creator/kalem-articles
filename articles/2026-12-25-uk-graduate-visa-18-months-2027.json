@@ -1,0 +1,110 @@
+{
+  "v": 1,
+  "slug": "uk-graduate-visa-18-months-2027",
+  "date": "2026-12-25",
+  "checked": "2026-12-24",
+  "country": "uk",
+  "name": "UK Graduate visa 2027",
+  "keyword": "uk graduate visa 18 months",
+  "title": "UK Graduate Visa Cut to 18 Months From 2027: What Changes",
+  "desc": "From 1 January 2027 the UK Graduate visa lasts 18 months instead of 2 years for bachelor's and master's graduates. Who is affected, costs and how to plan.",
+  "h1": "UK Graduate visa drops to 18 months from 1 January 2027",
+  "lead": "If you finish a bachelor's or master's degree in the UK and apply for the Graduate visa **on or after 1 January 2027**, you get **18 months** to stay and work instead of two years. PhD graduates still get three years. Here is who is affected, what it costs and how to plan your studies around it.",
+  "facts": [
+    ["18 months", "for bachelor's and master's graduates from 1 Jan 2027"],
+    ["3 years", "still granted to PhD graduates"],
+    ["£937", "Graduate visa application fee"],
+    ["£1,035 a year", "healthcare surcharge on the Graduate visa"]
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "nav": "What changes",
+      "h2": "What changes on 1 January 2027",
+      "blocks": [
+        {"p": "The Graduate visa lets you stay in the UK after your degree to work, or to look for work, without an employer sponsoring you. The official [GOV.UK Graduate visa page](https://www.gov.uk/graduate-visa) now states that the visa lasts **2 years if you apply on or before 31 December 2026** and **18 months if you apply on or after 1 January 2027**. A PhD or other doctoral qualification still gives 3 years."},
+        {"p": "The rule looks at the date you apply for the Graduate visa. It does not look at the date you started your course or received your Student visa. [UKCISA](https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules/), the UK advisory body for international students, confirms that anyone who applies before 1 January 2027 keeps the two years."},
+        {"table": {"caption": "Length of the Graduate visa by application date", "head": ["Your UK degree", "Apply by 31 Dec 2026", "Apply from 1 Jan 2027"], "rows": [["Bachelor's", "2 years", "18 months"], ["Master's", "2 years", "18 months"], ["PhD or other doctorate", "3 years", "3 years"]]}}
+      ]
+    },
+    {
+      "id": "who",
+      "nav": "Who is affected",
+      "h2": "Who is affected and who is not",
+      "blocks": [
+        {"ul": [
+          "**Starting a UK degree in 2027 or later:** affected. You will apply after you finish, so you receive 18 months.",
+          "**Already studying in the UK and finishing in 2027 or later:** affected, because the application date decides.",
+          "**Finished in 2026 and applying by 31 December 2026:** not affected. You keep two years.",
+          "**PhD and other doctoral graduates:** not affected. You keep three years."
+        ]},
+        {"p": "You can apply only after your university has told the Home Office that you completed the course, and you must apply before your Student visa expires. You do not have to wait for your graduation ceremony or your certificate. You must be inside the UK when you apply."},
+        {"note": "**A typical case:** a one-year master's that starts in September 2027 normally ends in autumn 2028. With the new rule, your time to find a job that leads to a longer visa is six months shorter than it was for students who graduated before you."}
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Graduate visa cost",
+      "h2": "What the Graduate visa costs",
+      "blocks": [
+        {"table": {"caption": "Graduate visa costs, checked 24 December 2026", "head": ["Item", "Amount"], "num": [1], "rows": [["Application fee", "£937"], ["Healthcare surcharge", "£1,035 per year"], ["Surcharge for an 18-month visa", "about £1,552"], ["Fee plus surcharge for 18 months", "about £2,490"]]}},
+        {"p": "The healthcare surcharge is charged by the year. For a part of a year of six months or less, an application made inside the UK pays half the yearly amount, as the [surcharge rules on GOV.UK](https://www.gov.uk/healthcare-immigration-application/how-much-pay) explain. That makes £1,035 for the first year plus £517.50 for the last six months. The online application calculates the exact amount for you before you pay."},
+        {"p": "Under the two-year rule the surcharge was £2,070, so the shorter visa costs less to obtain. The trade-off is time: the Graduate visa **cannot be extended**. When it ends, you need another visa to stay, for example a Skilled Worker visa with an employer that sponsors you."}
+      ]
+    },
+    {
+      "id": "student",
+      "nav": "Student visa costs",
+      "h2": "Student visa costs to plan before you travel",
+      "blocks": [
+        {"p": "The Graduate visa comes after your studies. Before that you need a Student visa, which has its own fee, surcharge and proof of living money. These are the amounts on GOV.UK on the day we checked:"},
+        {"table": {"head": ["Item", "Amount"], "num": [1], "rows": [["Student visa fee, applying from outside the UK", "£558"], ["Healthcare surcharge for students", "£776 per year"], ["Living money, course in London", "£1,570 per month, up to 9 months"], ["Living money, course outside London", "£1,203 per month, up to 9 months"]]}},
+        {"p": "For nine months that is **£14,130 in London** or **£10,827 outside London**, on top of your first year's tuition. According to the [GOV.UK money rules](https://www.gov.uk/student-visa/money), the money must stay in the account for at least 28 days in a row, and that period must end within 31 days of the day you apply."},
+        {"p": "From outside the UK you can apply up to 6 months before your course starts, and a decision usually takes about 3 weeks. Put the money in the account early, so that the 28 days are complete before you apply."}
+      ]
+    },
+    {
+      "id": "same",
+      "nav": "What stays",
+      "h2": "What stays the same",
+      "blocks": [
+        {"ul": [
+          "You can work in most jobs, look for work or be self-employed. You do not need a sponsor.",
+          "Your partner and children can stay with you if they are eligible.",
+          "You can travel abroad and return to the UK.",
+          "You cannot work as a professional sportsperson, and you cannot claim most public funds.",
+          "You cannot extend the visa, but you may be able to switch to another one."
+        ]}
+      ]
+    },
+    {
+      "id": "plan",
+      "nav": "How to plan",
+      "h2": "How to plan around the 18 months",
+      "blocks": [
+        {"ol": [
+          "**Start the job search in your final term.** Do not wait for graduation. You have six months less than earlier graduates had.",
+          "**Ask employers about sponsorship early.** Because the Graduate visa cannot be extended, find out in the first interviews whether the employer sponsors Skilled Worker visas.",
+          "**Choose the course length with this in mind.** A one-year master's is cheaper, but it gives you less time in the UK to build contacts before the 18 months begin.",
+          "**Compare the full cost with other countries.** Add tuition, the living money above, both visa fees and both surcharges. If budget is your main limit, our [list of private universities in Turkey with fees](/en/private-universities-in-turkey/) and our guide to [tuition and living costs in Turkey](/en/study-cost-in-turkish-universities/) give you figures to compare."
+        ]},
+        {"p": "Kalem advises students from the Middle East and Africa who apply to universities in the UK and in other countries. If you want your own case checked, with your certificate, grades and budget, [contact us](/en/contact-us/) and we will tell you which options are realistic."}
+      ]
+    }
+  ],
+  "faq": [
+    ["Does the 18-month rule apply if I started my degree before 2027?", "Yes, if you apply for the Graduate visa on or after 1 January 2027. The date of your Graduate visa application decides, not the date your course started."],
+    ["Do PhD graduates still get three years on the Graduate visa?", "Yes. A PhD or other doctoral qualification still gives three years. The change to 18 months covers bachelor's and master's graduates."],
+    ["How much does the UK Graduate visa cost in 2027?", "On 24 December 2026 the application fee was £937 and the healthcare surcharge was £1,035 per year. For an 18-month visa the surcharge is about £1,552, so the total is about £2,490. Fees can change, so check GOV.UK before you apply."],
+    ["Can I extend the Graduate visa after 18 months?", "No. The Graduate visa cannot be extended. To stay longer you need to switch to another visa, such as a Skilled Worker visa, if you meet its conditions."],
+    ["Can I apply for the Graduate visa from outside the UK?", "No. You must be in the UK, hold a valid Student visa, and apply after your university has told the Home Office that you completed your course."]
+  ],
+  "sources": [
+    ["GOV.UK: Graduate visa", "Length by application date, fee, conditions, what you can and cannot do", "https://www.gov.uk/graduate-visa"],
+    ["UKCISA: changes to the Student and Graduate rules", "Who is and is not affected from 1 January 2027", "https://www.ukcisa.org.uk/news/student-update-changes-to-the-student-and-graduate-rules/"],
+    ["GOV.UK: healthcare surcharge, how much you pay", "Yearly amounts and the half-year rule", "https://www.gov.uk/healthcare-immigration-application/how-much-pay"],
+    ["GOV.UK: Student visa, money you need", "Monthly living money and the 28-day rule", "https://www.gov.uk/student-visa/money"],
+    ["GOV.UK: Student visa", "Application fee, when to apply and decision times", "https://www.gov.uk/student-visa"]
+  ],
+  "related": ["private-universities-in-turkey", "study-cost-in-turkish-universities"]
+}
