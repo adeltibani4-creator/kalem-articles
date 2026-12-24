@@ -24,14 +24,15 @@ Never write: Ausbildung (planned only), a company registration number, "licensed
 Work in this order. Use Istanbul time for today's date.
 
 1. **Open the repository.** Attach `adeltibani4-creator/kalem-articles` with push access (add_repo), clone it, read `queue.json` and `index.json`.
-2. **Check yesterday.** Fetch `https://kalemuni.com/en/blog/<yesterday's slug>/`. If it is not live and more than 2 hours have passed since the push, do not push it again: follow "When something goes wrong" below and tell Adel.
-3. **News first.** Search for official changes in the last 7 days for each country Kalem sells: student visa rules, fees, caps, deadlines, scholarship calls, exam dates. Good queries: "<country> student visa change", "<country> international students new rule", "Türkiye Bursları", "TR-YÖS", "IRCC study permit", "Graduate route", "F-1 rule", "Sperrkonto". If something changes what an applicant must do or pay, and no published article covers it, write that today and leave the queue line for tomorrow.
-4. **Otherwise take the first open line of `queue.json`.** Skip it if a published article or one of the fixed `/en/` pages already answers the same search (compare keywords in `articles/`). Never write a second page for a search that an existing page targets: correct the existing article instead.
-5. **Research from the source.** Open the official pages yourself (government, embassy, university, the body that runs the programme) and take every number from them, with the date you read it. News sites and other agencies are leads, not sources. If the official page does not say something yet, write that it has not been announced.
-6. **Write the article file** (format below) as `articles/YYYY-MM-DD-slug.json`, dated today.
-7. **Check:** `php tools/kb.php check articles/<file>` until it prints OK. Then `php tools/kb.php render /tmp/out`, read the built page once from top to bottom, and go through the review list below.
-8. **Publish:** `php tools/kb.php index`, mark the line `"done": "<slug>"` in `queue.json`, commit, push to `main`. The page is live within about an hour.
-9. **Report to Adel in three lines:** today's title and address, yesterday's status, anything he must decide.
+2. **One a day.** If `articles/` already has a file dated today, do not write a second article today: do the check in the next step, report, and stop.
+3. **Check yesterday.** Fetch `https://kalemuni.com/en/blog/<yesterday's slug>/`. If it is not live and more than 2 hours have passed since the push, do not push it again: follow "When something goes wrong" below and tell Adel.
+4. **News first.** Search for official changes in the last 7 days for each country Kalem sells: student visa rules, fees, caps, deadlines, scholarship calls, exam dates. Good queries: "<country> student visa change", "<country> international students new rule", "Türkiye Bursları", "TR-YÖS", "IRCC study permit", "Graduate route", "F-1 rule", "Sperrkonto". If something changes what an applicant must do or pay, and no published article covers it, write that today and leave the queue line for tomorrow.
+5. **Otherwise take the first open line of `queue.json`.** Skip it if a published article or one of the fixed `/en/` pages already answers the same search (compare keywords in `articles/`). Never write a second page for a search that an existing page targets: correct the existing article instead.
+6. **Research from the source.** Open the official pages yourself (government, embassy, university, the body that runs the programme) and take every number from them, with the date you read it. News sites and other agencies are leads, not sources. If the official page does not say something yet, write that it has not been announced.
+7. **Write the article file** (format below) as `articles/YYYY-MM-DD-slug.json`, dated today.
+8. **Check:** `php tools/kb.php check articles/<file>` until it prints OK. Then `php tools/kb.php render /tmp/out`, read the built page once from top to bottom, and go through the review list below.
+9. **Publish:** `php tools/kb.php index`, mark the line `"done": "<slug>"` in `queue.json`, commit, push to `main`. The page is live within about an hour.
+10. **Report to Adel in three lines:** today's title and address, yesterday's status, anything he must decide.
 
 If `php` is not installed, check the article by hand against the rules below and push; the server checks it again.
 
