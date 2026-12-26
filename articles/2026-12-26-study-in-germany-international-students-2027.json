@@ -1,0 +1,170 @@
+{
+  "v": 1,
+  "slug": "study-in-germany-international-students-2027",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "country": "germany",
+  "name": "Study in Germany 2027",
+  "keyword": "study in germany",
+  "title": "Study in Germany 2027: Requirements, Costs and Steps",
+  "desc": "Study in Germany in 2027: no tuition at most public universities, €11,904 a year in a blocked account, and deadlines on 15 July and 15 January. All steps.",
+  "h1": "How to study in Germany as an international student in 2027",
+  "lead": "Most public universities in Germany charge **no tuition fees**. What you need instead is a school certificate that Germany recognises, the right language level, and proof of about **€11,904 a year** for living costs. The usual deadline for a winter start is **15 July**.",
+  "facts": [
+    ["No tuition fees", "at most public universities, in most cases"],
+    ["€11,904", "living money to prove for one year (2026 amount)"],
+    ["15 July", "usual application deadline for the winter semester"],
+    ["140 full days", "of work allowed per year during your studies"]
+  ],
+  "sections": [
+    {
+      "id": "glance",
+      "nav": "At a glance",
+      "h2": "Germany at a glance for international students",
+      "blocks": [
+        {"p": "Germany has around 420 universities and other higher education institutions, and more than 420,000 international students and doctoral candidates, according to [Make it in Germany](https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany), the German government's portal. At a public university you pay no tuition fees in most cases, only a semester contribution of about €300 on average."},
+        {"table": {"caption": "What Germany checks before you can enrol", "head": ["Requirement", "What the official pages say"], "rows": [
+          ["School certificate", "Must equal the German entrance qualification. If not, you first attend a preparatory college (Studienkolleg)."],
+          ["Language", "German-taught programmes: usually at least B2. English-taught programmes: proof of English."],
+          ["Money", "€11,904 for one year in a blocked account, or a scholarship or a sponsor's declaration."],
+          ["Visa", "A national visa before you travel, then a residence permit in Germany."]
+        ]}}
+      ]
+    },
+    {
+      "id": "certificate",
+      "nav": "Your certificate",
+      "h2": "Does your school certificate qualify?",
+      "blocks": [
+        {"p": "German universities ask for a higher education entrance qualification: a school-leaving certificate that qualifies you for university study. The DAAD, Germany's academic exchange service, explains on its [requirements page](https://www.daad.de/en/studying-in-germany/requirements/overview/) that applicants from outside the EU often need either two or three semesters of university study at home or a Studienkolleg before they can start a bachelor's degree."},
+        {"p": "Look up your country in the DAAD database on admission requirements. The official [Study in Germany site](https://www.study-in-germany.de/en/plan-your-studies/requirements/entrance-qualification/) lists the four answers it can give:"},
+        {"ul": [
+          "your certificate is recognised for any subject;",
+          "it is recognised only for certain subjects;",
+          "it is recognised only with one or two years of university study at home;",
+          "it is not recognised."
+        ]},
+        {"p": "A Studienkolleg is a preparatory college taught in German. You need German at about B1 to B2 and must pass an entrance examination. After two semesters you take the assessment test (Feststellungsprüfung). The university, not the database, makes the final decision on your certificate."},
+        {"note": "**Our advice:** search with the exact name of your certificate, for example the Thanaweya Amma, the Tawjihi, a baccalauréat or WAEC results. The answer also depends on your grades."}
+      ]
+    },
+    {
+      "id": "language",
+      "nav": "Language",
+      "h2": "Language: German or English?",
+      "blocks": [
+        {"p": "Most degree programmes are taught in German. For these, the DAAD says you generally need at least level B2, shown with a certificate that your university accepts. TestDaF and DSH are the best-known tests."},
+        {"p": "English-taught programmes do not ask for German, but you must prove your English instead. Each university names the tests and scores it accepts. In our experience, everyday German still helps with housing, part-time work and the job search."}
+      ]
+    },
+    {
+      "id": "apply",
+      "nav": "How to apply",
+      "h2": "Where and when to apply",
+      "blocks": [
+        {"p": "The right route depends on your country, certificate and subject. The [DAAD application page](https://www.daad.de/en/studying-in-germany/requirements/application-process/) describes three:"},
+        {"ul": [
+          "**Directly to the university**, through its own online portal.",
+          "**Through uni-assist**, which checks foreign certificates for its member universities. The university still decides on admission.",
+          "**Through the Stiftung für Hochschulzulassung** for medicine, pharmacy, veterinary medicine and dentistry, which have admission limits across Germany."
+        ]},
+        {"table": {"caption": "Usual application periods at public universities", "head": ["Start of studies", "Applications open", "Deadline"], "rows": [
+          ["Winter semester", "Early May", "15 July"],
+          ["Summer semester", "Early December", "15 January"]
+        ]}},
+        {"p": "Private universities and some programmes use other dates, so confirm the deadline on the programme's own page. Through uni-assist, the DAAD gives the cost as €75 for your first choice and €30 for each further course in the same semester. Universities ask for officially certified copies and translations, so start several weeks before the deadline."}
+      ]
+    },
+    {
+      "id": "costs",
+      "nav": "Costs",
+      "h2": "What studying in Germany costs",
+      "blocks": [
+        {"p": "Tuition is free at most public universities, but not everywhere. The state of Baden-Württemberg charges non-EU students €1,500 per semester, as its [science ministry](https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students) states. The Technical University of Munich has charged new non-EU students since the winter semester 2024/25."},
+        {"table": {"caption": "Costs on official pages, checked 26 December 2026", "head": ["Item", "Amount"], "num": [1], "rows": [
+          ["Tuition at most public universities", "None in most cases"],
+          ["Semester contribution, average", "About €300 per semester"],
+          ["Baden-Württemberg, non-EU students", "€1,500 per semester"],
+          ["TU Munich, non-EU, bachelor's", "Usually €2,000 or €3,000 per semester"],
+          ["TU Munich, non-EU, master's", "Usually €4,000 or €6,000 per semester"],
+          ["Accommodation, average for all students", "About €489 a month"],
+          ["Room in a student residence, average", "About €280 a month"],
+          ["Room in a shared flat", "€266 to €790 a month, by city"],
+          ["uni-assist check", "€75, then €30 per extra course"],
+          ["Student visa fee (Cairo embassy)", "€75, paid in local currency"]
+        ]}},
+        {"p": "[TU Munich's fee page](https://www.tum.de/en/studies/fees/tuition) also announces higher rates for students who start from the winter semester 2027/28: €2,300 or €3,400 for bachelor's programmes and €4,600 or €6,800 for master's programmes. The exact fee is shown on each programme's page."},
+        {"p": "Rent is the largest monthly cost. The [DAAD's housing page](https://www.daad.de/en/studying-in-germany/living-in-germany/renting/) puts a room in a shared flat in Munich at about €790 and the average price in Jena at €328. For a full monthly budget, start from the visa figure: €992 a month."}
+      ]
+    },
+    {
+      "id": "visa",
+      "nav": "Visa and money",
+      "h2": "Student visa and the blocked account",
+      "blocks": [
+        {"p": "Citizens of most countries outside the EU, including the Arab countries, need a national visa before they travel. For the [visa for studying](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying) you need an admission letter from a state-recognised university and proof of living costs: at least €11,904 for 2026, a scholarship, or a declaration of commitment from a sponsor in Germany."},
+        {"p": "Most students use a blocked account. You pay the yearly amount in before you apply, and after arrival the bank releases a fixed sum each month. The [Federal Foreign Office](https://www.auswaertiges-amt.de/en/sperrkonto/388600) gives that monthly limit for students as €992. Without an admission letter, there is a separate visa for seeking a study place, valid for up to nine months, which needs €1,091 a month (2026 figure)."},
+        {"note": "**The 2027 amount:** on 26 December 2026 neither the Foreign Office page nor Make it in Germany showed a new figure for 2027. The amount is updated every year, so check both pages again before you transfer the money."},
+        {"h3": "At the embassy: the example of Cairo"},
+        {"p": "The [Cairo embassy's information sheet](https://kairo.diplo.de/resource/blob/2573898/a82d6a8709a01047d704f86112ec24a5/250210-studium-englisch-data.pdf) for study visas, dated February 2025, says:"},
+        {"ul": [
+          "you hand in the application at the visa centre of TLScontact;",
+          "the visa fee is €75, paid in local currency;",
+          "processing takes about 4 to 5 weeks and can take longer;",
+          "certificates must be translated and legalised before you submit them;",
+          "German is proven with a B1 certificate from a recognised test centre, unless the programme is taught in English;",
+          "travel health insurance must cover at least €30,000."
+        ]},
+        {"p": "Other embassies ask for similar documents. Apply as soon as you have your admission letter."}
+      ]
+    },
+    {
+      "id": "work",
+      "nav": "Work rights",
+      "h2": "Working during and after your studies",
+      "blocks": [
+        {"p": "With a student residence permit you may work up to 140 full days or 280 half days a year, or up to 20 hours a week. Student assistant jobs at the university do not count towards this limit. After you graduate, you can receive a residence permit for up to 18 months to look for skilled employment. These are the rules on Make it in Germany; they are not a promise of a job."}
+      ]
+    },
+    {
+      "id": "steps",
+      "nav": "Step by step",
+      "h2": "Your steps, from today to arrival",
+      "blocks": [
+        {"ol": [
+          "**Check your certificate** in the DAAD database: direct entry or Studienkolleg first?",
+          "**Choose programmes** and note the language, the deadline and the application route.",
+          "**Take your language test** early, so the certificate arrives in time.",
+          "**Prepare certified copies and translations**, then apply by 15 July or 15 January.",
+          "**Open a blocked account** once you hold an admission letter.",
+          "**Apply for the visa** at the German embassy or its visa centre where you live.",
+          "**After arrival**, enrol, take out health insurance and apply for your residence permit."
+        ]},
+        {"p": "Kalem offers a paid application service for Germany (service fee €750), and the first consultation is free. [Send us your certificate and grades](/en/contact-us/) and we will tell you which route fits you. If Germany's rules do not suit your plans, see our guide to [studying in Turkey](/en/study-in-turkey/)."}
+      ]
+    }
+  ],
+  "faq": [
+    ["Is it free to study in Germany for international students?",
+     "At most public universities you pay no tuition fees, only a semester contribution of about €300 on average. Exceptions exist: Baden-Württemberg charges non-EU students €1,500 per semester, and the Technical University of Munich charges new non-EU students. You also pay your own living costs."],
+    ["How much money do I need to show for a German student visa?",
+     "On 26 December 2026 the official amount was at least €11,904 for one year, which is €992 a month, normally paid into a blocked account. A scholarship or a sponsor's declaration of commitment can replace it. No amount for 2027 had been published on the pages we checked."],
+    ["Can I study in Germany in English?",
+     "Yes. Some programmes are taught fully in English, and for these you prove your English instead of German. Most programmes are taught in German, where universities usually ask for at least level B2."],
+    ["What is a Studienkolleg and who needs it?",
+     "A Studienkolleg is a preparatory college for applicants whose school certificate does not give direct entry to a German university. It is taught in German, lasts two semesters and ends with an assessment test."]
+  ],
+  "sources": [
+    ["Make it in Germany: Studying in Germany", "Number of universities and international students, tuition, semester contribution, work during and after studies", "https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany"],
+    ["Make it in Germany: Visa for studying", "Visa requirements, €11,904 for 2026, study-place visa, work limits, 18 months after graduation", "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying"],
+    ["Federal Foreign Office: blocked account", "The yearly amount of €11,904 and the monthly limit of €992 for students", "https://www.auswaertiges-amt.de/en/sperrkonto/388600"],
+    ["DAAD: requirements overview", "Entrance qualification, Studienkolleg, German level B2", "https://www.daad.de/en/studying-in-germany/requirements/overview/"],
+    ["DAAD: application process", "Application routes, deadlines of 15 July and 15 January, uni-assist costs", "https://www.daad.de/en/studying-in-germany/requirements/application-process/"],
+    ["Study in Germany: university entrance qualification", "The four results of the DAAD database and the assessment test", "https://www.study-in-germany.de/en/plan-your-studies/requirements/entrance-qualification/"],
+    ["DAAD: renting a room", "Average accommodation cost, student residence and shared-flat prices, Munich and Jena", "https://www.daad.de/en/studying-in-germany/living-in-germany/renting/"],
+    ["Baden-Württemberg Ministry of Science: tuition fees for international students", "€1,500 per semester for non-EU students", "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students"],
+    ["Technical University of Munich: tuition fees for students from non-EU countries", "Current fees and the rates announced from winter semester 2027/28", "https://www.tum.de/en/studies/fees/tuition"],
+    ["German Embassy Cairo: information sheet for study visas (February 2025)", "Visa fee, processing time, documents, language proof and insurance", "https://kairo.diplo.de/resource/blob/2573898/a82d6a8709a01047d704f86112ec24a5/250210-studium-englisch-data.pdf"]
+  ],
+  "related": ["study-in-turkey", "study-cost-in-turkish-universities"]
+}
