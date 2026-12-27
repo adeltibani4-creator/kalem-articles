@@ -1,0 +1,170 @@
+{
+  "v": 1,
+  "slug": "turkiye-burslari-2027-dates-requirements",
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "country": "turkey",
+  "name": "Türkiye Bursları 2027",
+  "keyword": "turkiye burslari 2027",
+  "title": "Türkiye Bursları 2027: Dates, Requirements, How to Apply",
+  "desc": "Türkiye Bursları 2027: applications are expected from 10 January to 20 February, free and online. Minimum grades, age limits, what it pays and how to apply.",
+  "h1": "Türkiye Bursları 2027: when the Turkish government scholarship opens and who can apply",
+  "lead": "The official calendar of Türkiye Bursları, the Turkish government scholarship, gives the application period as **10 January to 20 February** every year. Applying is free and done online. On 27 December 2026 the general 2027 announcement was not yet on the official site, but a joint programme announced on 23 December uses the same dates for 2027.",
+  "facts": [
+    ["10 Jan – 20 Feb", "application period every year, per the official calendar"],
+    ["70% / 75% / 90%", "minimum grades: bachelor's, graduate, health sciences"],
+    ["Under 21 / 30 / 35", "age limits: bachelor's, master's, PhD"],
+    ["Free", "to apply, online through the scholarship's own system"]
+  ],
+  "sections": [
+    {
+      "id": "dates",
+      "nav": "2027 dates",
+      "h2": "When do applications open for 2027?",
+      "blocks": [
+        {"p": "Expect **10 January to 20 February 2027**, and confirm it on the official site. The programme is run by YTB, the Presidency for Turks Abroad and Related Communities. On 27 December 2026 its pages showed:"},
+        {"ul": [
+          "The [official calendar](https://www.turkiyeburslari.gov.tr/calendar) gives the application period as 10 January to 20 February, with no year printed.",
+          "On 23 December 2026 YTB announced the [YTB–IsDB joint programme for 2027](https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128) with application dates of 10 January to 20 February 2027, through the same website.",
+          "The general 2027 announcement was not yet in the news list. The newest one was still [the 2026 announcement](https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121), published on 29 December 2025 with the dates 10 January to 20 February 2026."
+        ]},
+        {"table": {"caption": "The yearly timetable on the official calendar", "head": ["Stage", "When"], "rows": [
+          ["Applications", "10 January – 20 February"],
+          ["Evaluation", "March – April"],
+          ["Interviews", "April – June"],
+          ["Results announced", "Early August"],
+          ["Travel to Turkey", "September"]
+        ]}},
+        {"note": "**Not announced yet:** the pages gave no opening or closing hour for 2027. Our advice: look at the official site again from 1 January and do not leave your application to the last days."}
+      ]
+    },
+    {
+      "id": "who",
+      "nav": "Who can apply",
+      "h2": "Who can apply: nationality, grades and age",
+      "blocks": [
+        {"p": "Citizens of all countries can apply, including students who will graduate by the end of the current academic year. Two groups cannot: Turkish citizens (and people who have lost Turkish citizenship), and students already enrolled at a Turkish university at the level they apply for. These rules are on the [programme's criteria page](https://www.turkiyeburslari.gov.tr/scholarshipsprograms) and on [YTB's own page](https://ytb.gov.tr/daireler/uluslararasi-ogrenciler/turkiye-burslari)."},
+        {"table": {"caption": "Minimum grades and age limits on the official pages, read 27 December 2026", "head": ["Level", "Minimum academic result", "Age"], "rows": [
+          ["Associate and bachelor's degree", "70%", "Under 21"],
+          ["Master's degree", "75%", "Under 30"],
+          ["PhD", "75%", "Under 35"],
+          ["Medicine, dentistry, pharmacy", "90%", "As for the level"],
+          ["Research scholarship", "Not stated", "Under 50"]
+        ]}},
+        {"p": "The pages do not say on which date your age is counted, so if you are close to a limit, check the application system as soon as it opens."},
+        {"p": "For future doctors: the [full-time programmes page](https://www.turkiyeburslari.gov.tr/fulltimeprograms) lists health sciences among the bachelor's fields, but says no scholarships are awarded in health sciences at master's and PhD level."},
+        {"note": "**Our advice:** if your certificate is not marked in percentages, for example a baccalauréat out of 20 or WAEC letter grades, enter your results exactly as they appear. The pages we read do not explain how other grading scales are converted."}
+      ]
+    },
+    {
+      "id": "covers",
+      "nav": "What it covers",
+      "h2": "What the scholarship covers",
+      "blocks": [
+        {"p": "The programme's site lists these benefits:"},
+        {"ul": [
+          "placement in a university and department;",
+          "the tuition fee;",
+          "a monthly payment (stipend);",
+          "accommodation;",
+          "health insurance;",
+          "a one-year Turkish language course;",
+          "a flight ticket at the start of your studies and one when you graduate."
+        ]},
+        {"table": {"caption": "Monthly stipend on the programme's site, read 27 December 2026", "head": ["Level", "Per month"], "num": [1], "rows": [
+          ["Bachelor's degree", "6,500 TL"],
+          ["Master's degree", "9,500 TL"],
+          ["PhD", "13,000 TL"]
+        ]}},
+        {"note": "**Check the amounts:** the pages give no year for these figures, and YTB's own page still shows lower ones (3,500, 5,000 and 6,500 TL). No stipend for the 2027 intake had been announced on 27 December 2026. It is paid in Turkish lira, so its value in your home currency moves with the exchange rate."},
+        {"p": "According to the [benefits page](https://www.turkiyeburslari.gov.tr/whyturkiyescholarships), bachelor's students can stay in a dormitory for the whole of their studies, with the fee covered. Master's and PhD students have a dormitory place in the first year and receive a housing allowance after that. A separate Merit Scholarship, for applicants with an average of at least 90% and high international test scores, pays twice the regular stipend."}
+      ]
+    },
+    {
+      "id": "apply",
+      "nav": "How to apply",
+      "h2": "How to apply and which documents to prepare",
+      "blocks": [
+        {"p": "You apply online in the Türkiye Scholarships Application System (TBBS), reached from the official website. YTB states that applying is free, and the site says the form can be completed in eight languages, including English, Arabic and French. You choose only from the universities and departments the system offers you."},
+        {"p": "The [application page](https://www.turkiyeburslari.gov.tr/applysteps) lists the documents every candidate uploads:"},
+        {"ul": [
+          "a valid identity document: national ID card or passport;",
+          "a photograph taken within the last year;",
+          "national exam results, if you have any;",
+          "your diploma or a temporary graduation certificate;",
+          "your transcript;",
+          "international exam results (GRE, GMAT, SAT and similar), if your chosen programme asks for them;",
+          "language test results such as TOEFL or DELF, if your chosen programme asks for them;",
+          "for PhD applicants only: a research proposal and a written example of your research."
+        ]},
+        {"p": "Programmes taught in English or another foreign language ask for an internationally accepted language certificate. Every scholarship holder without a C1 certificate in Turkish attends the one-year Turkish course and must reach C1 by the end of it. Our [guide to the TÖMER exams](/en/tomer-exams/) explains the Turkish levels."},
+        {"note": "**Our advice:** the experts read your letter of intent, so write it yourself and choose programmes that match your certificate. Be careful with anyone who asks for money to secure this scholarship."}
+      ]
+    },
+    {
+      "id": "selection",
+      "nav": "Selection",
+      "h2": "How candidates are selected",
+      "blocks": [
+        {"p": "Selection has several stages, described on the [evaluation page](https://www.turkiyeburslari.gov.tr/evaluationandselectionprocess):"},
+        {"ol": [
+          "**Preliminary check.** Every application is checked against the minimum grade, the age limit and the required documents.",
+          "**Expert evaluation.** A committee looks at your academic record, career goals, the consistency of your choices, your letter of intent and your social activities, and sets the interview list.",
+          "**Test.** Bachelor's candidates sit a 60-minute test of 30 questions in mathematics, geometry and logic before the interview.",
+          "**Interview.** Academics and experts interview each candidate face to face, usually for 15 to 30 minutes.",
+          "**Final decision.** A selection committee draws up the list of winners."
+        ]},
+        {"p": "The same page says that in some countries, with Sudan and Afghanistan given as examples, YTB may hold longer exams of 80 to 100 questions."}
+      ]
+    },
+    {
+      "id": "chances",
+      "nav": "Your chances",
+      "h2": "How competitive is it?",
+      "blocks": [
+        {"p": "Very. YTB's own page says the programme received 121,830 applications from 170 countries in 2024, and that about 5,000 international students receive a scholarship each year. That is roughly one award for every 24 applications. Meeting the minimum grade only lets your file pass the first check. Nobody can promise you this scholarship, so plan a second option."}
+      ]
+    },
+    {
+      "id": "isdb",
+      "nav": "Joint programme",
+      "h2": "The YTB–IsDB joint scholarship for 2027",
+      "blocks": [
+        {"p": "The announcement of 23 December 2026 concerns a programme funded jointly by YTB and the Islamic Development Bank (IsDB). It is for students from IsDB member countries and from Muslim communities around the world, at associate, bachelor's, master's and PhD level, in fields linked to the Sustainable Development Goals."},
+        {"p": "Applications are accepted only through the Türkiye Scholarships website: on the application screen you select \"Yes\" under \"Joint Scholarship Programs\". The eligible countries and fields are in a PDF attached to the announcement, so check that your country and subject are on it first."}
+      ]
+    },
+    {
+      "id": "plan-b",
+      "nav": "Plan B",
+      "h2": "If you do not win: studying in Turkey at your own cost",
+      "blocks": [
+        {"p": "Results come in early August, close to the start of the academic year. Our advice: prepare a second route while you wait, so that a refusal does not cost you a year. One route is a private university in Turkey, where you pay the tuition yourself. Kalem registers students at [private universities in Turkey](/en/private-universities-in-turkey/), and registration through us is free for the student. Current tuition fees are on our [study cost page](/en/study-cost-in-turkish-universities/), and our [Study in Turkey guide](/en/study-in-turkey/) explains the steps. The first consultation is free: [send us your certificate and grades](/en/contact-us/) and we will tell you which options fit them."}
+      ]
+    }
+  ],
+  "faq": [
+    ["When does the Türkiye Bursları 2027 application open?",
+     "The official calendar gives 10 January to 20 February every year. On 27 December 2026 the general 2027 announcement was not yet published, but the YTB–IsDB joint programme announced on 23 December 2026 gives 10 January to 20 February 2027."],
+    ["Is the Türkiye Bursları application free?",
+     "Yes. YTB states that applications are made online and free of charge through the Türkiye Bursları website."],
+    ["What is the age limit for Türkiye Bursları?",
+     "Under 21 for associate and bachelor's degrees, under 30 for a master's degree, under 35 for a PhD and under 50 for the research scholarship. The official pages we read do not say on which date the age is counted."],
+    ["What grades do I need for the Turkish government scholarship?",
+     "The minimum academic result is 70% for bachelor's applicants, 75% for master's and PhD applicants, and 90% for medicine, dentistry and pharmacy. These are minimums for your file to be considered, not a promise of a scholarship."],
+    ["How much is the Türkiye Bursları monthly stipend?",
+     "On 27 December 2026 the programme's site listed 6,500 TL a month for bachelor's students, 9,500 TL for master's students and 13,000 TL for PhD students, with no year stated. YTB's own page still showed lower amounts, and no figure for the 2027 intake had been announced."]
+  ],
+  "sources": [
+    ["Türkiye Scholarships: application calendar", "Application period 10 January to 20 February and the yearly timetable of evaluation, interviews, results and travel", "https://www.turkiyeburslari.gov.tr/calendar"],
+    ["Türkiye Scholarships: YTB–IsDB joint programme 2027 (23 December 2026)", "Application dates 10 January to 20 February 2027, who the joint programme is for and how to select it", "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128"],
+    ["Türkiye Scholarships: 2026 applications (29 December 2025)", "Last year's application dates and the date the announcement was published", "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121"],
+    ["Türkiye Scholarships: scholarship programmes and criteria", "Who can and cannot apply, minimum academic results and age limits", "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"],
+    ["Türkiye Scholarships: full-time programmes", "Benefits, monthly stipend amounts, fields by level, health sciences at graduate level, Merit Scholarship", "https://www.turkiyeburslari.gov.tr/fulltimeprograms"],
+    ["Türkiye Scholarships: why Türkiye Scholarships", "Dormitory and housing arrangements for bachelor's, master's and PhD students", "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships"],
+    ["Türkiye Scholarships: how to apply", "Required documents, the TBBS application system, application languages, Turkish C1 rule", "https://www.turkiyeburslari.gov.tr/applysteps"],
+    ["Türkiye Scholarships: evaluation and selection process", "Stages of selection, the test, the interview and the final decision", "https://www.turkiyeburslari.gov.tr/evaluationandselectionprocess"],
+    ["YTB: Türkiye Bursları (in Turkish)", "Free online application, criteria, number of applications in 2024, awards per year, older stipend amounts", "https://ytb.gov.tr/daireler/uluslararasi-ogrenciler/turkiye-burslari"]
+  ],
+  "related": ["study-in-turkey", "private-universities-in-turkey", "study-cost-in-turkish-universities"]
+}
