@@ -1,0 +1,150 @@
+{
+  "v": 1,
+  "slug": "canada-study-permit-cap-2027",
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "country": "canada",
+  "name": "Canada study permit cap 2027",
+  "keyword": "canada study permit cap 2027",
+  "title": "Canada Study Permit Cap 2027: 309,670 Spaces, Who Needs a PAL",
+  "desc": "Canada expects up to 403,000 study permits in 2027, 150,000 of them for new students, and takes 309,670 capped applications. Who needs a PAL, costs, steps.",
+  "h1": "Canada's 2027 study permit cap: what the numbers mean for a new applicant",
+  "lead": "Canada expects to issue up to **403,000 study permits in 2027**, of which 150,000 are for students arriving for the first time, according to the immigration department's notice of 1 December 2026. It will accept at most **309,670 applications** from students who need a provincial or territorial attestation letter (PAL/TAL), the same number as in 2026.",
+  "facts": [
+    ["403,000", "study permits expected in 2027, down from 408,000"],
+    ["150,000", "of them for newly arriving students"],
+    ["309,670", "applications accepted from students who need a PAL/TAL"],
+    ["CAN$23,448", "living money to show for one student, outside Quebec"]
+  ],
+  "sections": [
+    {
+      "id": "numbers",
+      "nav": "The 2027 numbers",
+      "h2": "What Canada announced for 2027",
+      "blocks": [
+        {"p": "On 1 December 2026 Immigration, Refugees and Citizenship Canada (IRCC), the federal immigration department, published [its notice on the 2027 cap](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html). It expects to issue **up to 403,000 study permits in 2027**. That is 5,000 fewer than the 2026 target, and the whole cut falls on new arrivals: 150,000 instead of 155,000."},
+        {"table": {"caption": "IRCC notices of 25 November 2025 (for 2026) and 1 December 2026 (for 2027)", "head": ["Figure", "2026", "2027"], "num": [1, 2], "rows": [
+          ["Study permits expected, in total", "408,000", "403,000"],
+          ["For newly arriving students", "155,000", "150,000"],
+          ["Extensions for students already in Canada", "253,000", "253,000"],
+          ["Applications accepted from students who need a PAL/TAL", "309,670", "309,670"]
+        ]}}
+      ]
+    },
+    {
+      "id": "meaning",
+      "nav": "What the cap limits",
+      "h2": "What the cap limits, and what it does not",
+      "blocks": [
+        {"p": "The number that matters to a new applicant is **309,670**, and it is not a number of permits. It is the most applications IRCC will accept for processing in 2027 from students who need an attestation letter, and the notice itself says not all of them will be approved."},
+        {"p": "The [2026 notice](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html) shows how wide the gap can be. For the same 309,670 application spaces, IRCC's 2026 target was 180,000 study permits for students who need a letter. The 2027 notice does not print that target or an approval rate."},
+        {"note": "**Our reading:** a space under the cap means your file will be examined. It does not decide the answer: your documents do."},
+        {"p": "Two things are not in the 2027 notice: how many spaces each school has (provinces and territories share out their spaces among their own institutions), and what happens when a province has used all its spaces."}
+      ]
+    },
+    {
+      "id": "provinces",
+      "nav": "By province",
+      "h2": "The 2027 application spaces by province and territory",
+      "blocks": [
+        {"p": "Every province and territory keeps the number it had in 2026. Ontario and Quebec together hold 197,849 of the 309,670 spaces, almost two thirds."},
+        {"table": {"caption": "2027 application allocation, IRCC notice of 1 December 2026", "head": ["Province or territory", "Application spaces"], "num": [1], "rows": [
+          ["Ontario", "104,780"],
+          ["Quebec", "93,069"],
+          ["British Columbia", "32,596"],
+          ["Alberta", "32,271"],
+          ["Saskatchewan", "11,349"],
+          ["Manitoba", "11,196"],
+          ["Nova Scotia", "8,480"],
+          ["New Brunswick", "8,004"],
+          ["Newfoundland and Labrador", "5,507"],
+          ["Prince Edward Island", "1,376"],
+          ["Northwest Territories", "785"],
+          ["Yukon", "257"],
+          ["Nunavut", "0"],
+          ["Total", "309,670"]
+        ]}},
+        {"p": "Nunavut has no spaces because, the notice explains, it has no designated post-secondary institution."}
+      ]
+    },
+    {
+      "id": "pal",
+      "nav": "Who needs a PAL",
+      "h2": "Who needs a PAL or TAL in 2027, and who does not",
+      "blocks": [
+        {"p": "A provincial attestation letter (PAL), called a territorial attestation letter (TAL) in the territories, confirms that you hold one of the province's spaces under the cap. IRCC's [attestation letter page](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html) says it is usually required. The province issues it, but you get it through your school, officially a designated learning institution (DLI). IRCC's [documents page](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html) says that in most cases you must first accept the offer and pay the tuition, in part or in full."},
+        {"p": "The attestation letter page lists who does not need one. The main groups:"},
+        {"ul": [
+          "pupils going to preschool, primary or secondary school, up to grade 12;",
+          "students entering a degree-granting master's or doctoral programme at a public institution;",
+          "exchange students who pay no tuition to the Canadian school;",
+          "holders of a Global Affairs Canada scholarship;",
+          "students already in Canada who extend their permit at the same school and the same level of study."
+        ]},
+        {"p": "If you rely on an exception, the page says you must send proof of it. Outside the exceptions the letter is required: that includes bachelor's degrees, college diplomas and graduate diplomas."},
+        {"note": "**A date to watch:** the attestation letter page, updated on 21 December 2026, says a letter for the 2027 cap year is valid until 31 December 2027 unless it shows an earlier date, and a letter from an earlier cap year cannot be used. A letter issued in 2026 therefore ends on 31 December 2026. The letter must be valid on the day you apply, not on the day classes start."},
+        {"p": "The letter goes in with the application. IRCC's [instructions to its officers](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/study-permits/attestation-letters.html) say that when a letter is required and missing, the application is not accepted for processing and the fees are returned."},
+        {"h3": "Quebec: a CAQ instead of a PAL"},
+        {"p": "Students going to Quebec need a Quebec Acceptance Certificate (CAQ) from the Quebec government instead of a PAL. The attestation letter page adds that most students who are exempt from the PAL and study in Quebec must still get a CAQ."}
+      ]
+    },
+    {
+      "id": "graduate",
+      "nav": "Master's and PhD",
+      "h2": "Master's and PhD students: no letter, with conditions",
+      "blocks": [
+        {"p": "Since 1 January 2026, students entering a degree-granting master's or doctoral programme at a public institution have not needed a letter, and the 2027 notice keeps this exemption. IRCC's instructions for 2026 set its limits: it does not cover private institutions, graduate diplomas or certificates, and a course you must take before the degree still needs a letter. Those instructions run until 31 December 2026, so read the attestation letter page again before you apply in 2027."},
+        {"p": "For doctoral students, IRCC's [page on faster processing](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/graduate-student/faster-processing.html) says it aims to process their applications within 2 weeks if they apply online from outside Canada with a complete file. The 2 weeks start only after you have given biometrics and the school has confirmed your letter of acceptance. Master's students are not included."}
+      ]
+    },
+    {
+      "id": "money",
+      "nav": "Money and fees",
+      "h2": "What you must pay and prove: the cap does not change it",
+      "blocks": [
+        {"table": {"caption": "IRCC fee list and proof-of-funds page, read 28 December 2026 (amounts outside Quebec)", "head": ["Item", "Amount"], "num": [1], "rows": [
+          ["Study permit fee, per person", "CAN$150"],
+          ["Biometrics fee, per person", "CAN$85"],
+          ["Living money for one year, student alone", "CAN$23,448"],
+          ["Living money, student and one family member", "CAN$29,192"]
+        ]}},
+        {"p": "The living-money amounts on IRCC's [proof of financial support page](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html) apply to applications made on or after 1 September 2026, everywhere except Quebec, which sets its own amounts. They do not include tuition or travel, which you must show on top. Accepted proof includes a guaranteed investment certificate (GIC) from a Canadian financial institution, bank statements for the past 6 months, a student loan from a bank, or a scholarship letter."},
+        {"p": "Every amount is in Canadian dollars, so the sum in Egyptian pounds, dirhams, dinars or naira moves with the exchange rate. The same page says that if your country controls the movement of foreign currency, you must show that you are allowed to take the money out."}
+      ]
+    },
+    {
+      "id": "steps",
+      "nav": "What to do now",
+      "h2": "What to do now if you want to start in 2027",
+      "blocks": [
+        {"p": "This order is our advice, based on the rules above:"},
+        {"ol": [
+          "Fix the level first. A master's degree or PhD at a public university needs no attestation letter. A bachelor's degree or a college diploma does.",
+          "Get your letter of acceptance, then ask the school when it issues the attestation letter and what it asks you to pay first.",
+          "Do not wait for the last months of the year: the notice does not say what happens when a province's spaces are used up.",
+          "Apply online, with the attestation letter in the same file. IRCC asks your school to confirm the letter of acceptance. If the school does not answer in time, the application is returned and the fee refunded."
+        ]},
+        {"p": "Kalem helps students apply to study in Canada as a paid service (price on request), and the first consultation is free: [send us your certificate and grades](/en/contact-us/) and we will tell you which options fit them. We cannot promise an admission or a study permit: the school and IRCC decide. Our advice is to keep a second option open until the permit is issued, for example [Germany](/en/blog/study-in-germany-international-students-2027/) or [Turkey](/en/study-in-turkey/)."}
+      ]
+    }
+  ],
+  "faq": [
+    ["How many study permits will Canada issue in 2027?", "IRCC's notice of 1 December 2026 says it expects to issue up to 403,000 study permits in 2027: 150,000 for newly arriving students and 253,000 extensions for students already in Canada."],
+    ["Is the 2027 cap a limit on approved study permits?", "Not directly. The cap of 309,670 is the most applications IRCC will accept for processing from students who need a provincial or territorial attestation letter. The notice says not all of them will be approved."],
+    ["Do master's students need a PAL for Canada in 2027?", "No, if the programme is a degree-granting master's or doctoral programme at a public institution: IRCC's notice says this group stays exempt in 2027. Private institutions, graduate diplomas and certificates are not covered. Students going to Quebec need a Quebec Acceptance Certificate (CAQ)."],
+    ["Can I use a PAL issued in 2026 to apply in 2027?", "No. On 28 December 2026 IRCC's attestation letter page said a letter for the 2026 cap year is valid until 31 December 2026, and a letter from an earlier cap year cannot be used. For an application in 2027 you need a letter for the 2027 cap year."],
+    ["How much money do I need to show for a Canada study permit?", "For applications made on or after 1 September 2026, a student applying alone must show CAN$23,448 for one year of living costs outside Quebec, on top of tuition and travel. Quebec sets its own amounts."]
+  ],
+  "sources": [
+    ["IRCC notice: 2027 provincial and territorial allocations under the international student cap (1 December 2026)", "403,000 permits, 150,000 new arrivals, 253,000 extensions, the 309,670 application cap, the table by province, who stays exempt", "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"],
+    ["IRCC notice: 2026 provincial and territorial allocations (25 November 2025)", "2026 figures for comparison: 408,000, 155,000, 253,000, the 180,000 permit target for students who need a letter", "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html"],
+    ["IRCC: provincial attestation letter or territorial attestation letter", "Who does not need a letter, proof of an exception, validity until 31 December of the cap year, the CAQ for Quebec", "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html"],
+    ["IRCC: study permit, get the right documents", "The letter comes through your school after you accept the offer and pay tuition; the school confirms the letter of acceptance", "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"],
+    ["IRCC programme instructions: attestation letters", "Limits of the master's and doctoral exemption in the 2026 instructions; what happens to an application without a required letter", "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/study-permits/attestation-letters.html"],
+    ["IRCC: proof of financial support", "Living-money amounts from 1 September 2026, what they exclude, accepted proof, foreign exchange controls, Quebec", "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"],
+    ["IRCC: citizenship and immigration fee list", "Study permit fee of CAN$150 and biometrics fee of CAN$85 per person", "https://ircc.canada.ca/english/information/fees/fees.asp"],
+    ["IRCC: faster processing for doctoral students", "The 2-week processing aim for doctoral students, its conditions and when the 2 weeks start", "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/graduate-student/faster-processing.html"],
+    ["IRCC: apply for a study permit as a graduate student", "No attestation letter for master's and doctoral degrees at public institutions since 1 January 2026; Quebec requirements still apply", "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/graduate-student/how-to-apply.html"]
+  ],
+  "related": ["blog/study-in-germany-international-students-2027", "blog/uk-graduate-visa-18-months-2027", "study-in-turkey"]
+}
