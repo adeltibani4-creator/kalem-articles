@@ -24,6 +24,12 @@
             "slug": "canada-study-permit-cap-2027",
             "date": "2026-12-28",
             "sha256": "95c8580af6913a053072b69b44ff4c6a23abbf844512f5de28058ac7f6e38f6f"
+        },
+        {
+            "file": "articles/2026-12-29-germany-blocked-account-2027-amount.json",
+            "slug": "germany-blocked-account-2027-amount",
+            "date": "2026-12-29",
+            "sha256": "3c4294b11a1e83166a71caae93d03acf74fca308e0004a79d80b833a1ebb2db3"
         }
     ]
 }
