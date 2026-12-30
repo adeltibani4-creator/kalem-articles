@@ -1,0 +1,292 @@
+{
+  "v": 1,
+  "slug": "f-1-duration-of-status-2027-rule-cancelled",
+  "date": "2026-12-30",
+  "checked": "2026-12-30",
+  "country": "usa",
+  "name": "F-1 duration of status 2027",
+  "keyword": "f-1 duration of status 2027",
+  "title": "F-1 Duration of Status in 2027: Court Cancels the 4-Year Limit",
+  "desc": "A US court cancelled the rule that would have limited F-1 students to a fixed stay of up to 4 years. Duration of status (D/S) still applies. What to do now.",
+  "h1": "Duration of status stays for F-1 students: the fixed 4-year rule was cancelled in court",
+  "lead": "**Duration of status (D/S) still applies to F-1 students.** On 16 November 2026 a US federal court cancelled the rule that would have replaced it with a fixed stay of at most four years, and the rule never took effect. By 14 December 2026 the government had not appealed that judgment, so a student starting in 2027 should plan under the existing rules and watch for an appeal.",
+  "facts": [
+    [
+      "16 Nov 2026",
+      "the day the court cancelled the fixed admission rule"
+    ],
+    [
+      "D/S",
+      "still the rule: stay while you keep your student status"
+    ],
+    [
+      "60 days",
+      "grace period after the programme, not the rule's 30"
+    ],
+    [
+      "46–52",
+      "Senate vote of 2 December 2026; the judgment stands"
+    ]
+  ],
+  "sections": [
+    {
+      "id": "now",
+      "nav": "What applies now",
+      "h2": "What applies to F-1 students on 30 December 2026",
+      "blocks": [
+        {
+          "p": "The rule in force is the old one. An F-1 student is admitted for **duration of status**, written \"D/S\" on the I-94 arrival record, and may stay as long as they keep their student status, with no fixed end date. The University of Pennsylvania's international office says in [its notice on the judgment](https://global.upenn.edu/isss/news-articles/immigration-policy-update-federal-court-vacates-duration-of-status-d-s-final-rule/) that the fixed-date rule never took effect and that students do not need to do anything because of it."
+        },
+        {
+          "p": "The cancelled rule is a final rule of the Department of Homeland Security (DHS), published in the [Federal Register on 17 July 2026](https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant). It was due to start on 15 September 2026 and would have given each student an end date: the programme end date on the I-20 form or four years, whichever came first."
+        },
+        {
+          "note": "**How we checked:** DHS's own Study in the States pages did not open for us on 30 December 2026. The facts here come from the Federal Register, the Senate's vote record and six US university international offices."
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "nav": "Timeline",
+      "h2": "From the rule to the judgment: the dates",
+      "blocks": [
+        {
+          "table": {
+            "caption": "Read on 30 December 2026",
+            "head": [
+              "Date",
+              "What happened",
+              "Where we read it"
+            ],
+            "rows": [
+              [
+                "17 July 2026",
+                "DHS publishes the final rule, to start on 15 September 2026",
+                "Federal Register"
+              ],
+              [
+                "14 September 2026",
+                "The US District Court for the District of Massachusetts postpones the rule nationwide, one day before its start",
+                "Yale, Pennsylvania"
+              ],
+              [
+                "30 September 2026",
+                "The government appeals that order to the First Circuit court of appeals",
+                "Pennsylvania, Presidents' Alliance"
+              ],
+              [
+                "16 November 2026",
+                "Judge F. Dennis Saylor IV cancels (vacates) the whole rule",
+                "Stanford, Illinois"
+              ],
+              [
+                "2 December 2026",
+                "The Senate votes 46 to 52 against taking up a resolution to disapprove the rule",
+                "Senate vote 285"
+              ],
+              [
+                "14 December 2026",
+                "No appeal of the November judgment yet; the September appeal appears moot",
+                "Presidents' Alliance"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Stanford's [summary of the judgment](https://immigration.stanford.edu/news/duration-status-final-rule-vacated-federal-court) says the court set the rule aside in its entirety, under the Administrative Procedure Act, as arbitrary and capricious. NAFSA, the association of international educators and one of the organisations that brought the case, [gives two of the reasons](https://www.nafsa.org/legal-defense-DS): DHS had not properly weighed the checks it already has through SEVIS, its student records system, and the limits on changing programme or school went beyond its powers under immigration law."
+        }
+      ]
+    },
+    {
+      "id": "ds",
+      "nav": "How D/S works",
+      "h2": "What duration of status means for your stay",
+      "blocks": [
+        {
+          "p": "Under D/S your permission to stay is tied to your studies, not to a calendar date. The University of Illinois [explains](https://isss.illinois.edu/students/understanding-immigration-docs/ds/) that students admitted under duration of status, shown as \"D/S\" on the I-94, may remain without a fixed end date while they actively maintain status. That includes making normal progress towards the degree and, later, authorised Optional Practical Training (OPT)."
+        },
+        {
+          "ul": [
+            "**More time:** you ask your university's international office. Purdue [describes the extension](https://www.purdue.edu/gpp/iss/federal-updates/fixed-period-of-admission.html) as a step completed by the school's designated official, with no formal application to the government.",
+            "**After you finish:** F-1 students generally have a 60-day grace period after their programme or their authorised post-completion practical training, according to Pennsylvania's notice.",
+            "**Changing major, level or school:** Yale's [questions and answers](https://oiss.yale.edu/immigration/elimination-of-duration-of-status-summary-faqs) say the existing rules still apply."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "nav": "The cancelled rule",
+      "h2": "What the cancelled rule would have changed",
+      "blocks": [
+        {
+          "p": "Nothing in the right-hand column is in force. It is here because the government can still appeal, and because it shows what was at stake."
+        },
+        {
+          "table": {
+            "caption": "International offices of Yale, Illinois, Purdue and Pennsylvania, read 30 December 2026",
+            "head": [
+              "Point",
+              "Today (duration of status)",
+              "Cancelled rule"
+            ],
+            "rows": [
+              [
+                "Length of stay",
+                "As long as you maintain student status",
+                "Until the I-20 programme end date or four years, whichever is shorter"
+              ],
+              [
+                "Grace period after the programme",
+                "60 days",
+                "30 days"
+              ],
+              [
+                "Extending your stay",
+                "Through your university's international office",
+                "Form I-539 to the immigration service (USCIS), with a filing fee and at least an updated I-20 and proof of funding for one year"
+              ],
+              [
+                "Changing major or school, bachelor's level",
+                "Existing rules apply",
+                "Not allowed in the first academic year"
+              ],
+              [
+                "Changing programme or school, graduate level",
+                "Existing rules apply",
+                "No change of programme at any point; no transfer before graduation"
+              ],
+              [
+                "A further degree",
+                "Existing rules apply",
+                "Only at a higher level than a degree already obtained"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Berkeley's international office [listed](https://internationaloffice.berkeley.edu/immigration/end-of-ds-students) an application fee of $420 online or $470 on paper for the I-539. Yale notes that four years was a limit on a single period of admission, not on a student's total time in the United States."
+        },
+        {
+          "note": "**Our reading:** the students with most to lose were those whose path is longer than four years on paper, for example an English language course before the degree. Under the rule, staying past the fixed date would have meant a paid application to the government in the middle of your studies."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "nav": "What can change",
+      "h2": "What can still change: the appeal and the Senate vote",
+      "blocks": [
+        {
+          "p": "**The appeal.** The Presidents' Alliance on Higher Education and Immigration, another of the organisations that brought the case, [reported](https://www.presidentsalliance.org/duration-of-status-litigation/) that by 14 December 2026 the government had not appealed the November judgment but could still do so. Purdue notes that the government has 60 days from the entry of the final judgment to file a notice of appeal. Counted from 16 November 2026, that runs to about mid-January 2027. This is our count, not a date published by the court."
+        },
+        {
+          "p": "An appeal would not bring the rule back by itself. Yale and Stanford both tell their students that filing an appeal does not put the rule into effect, and NAFSA writes that duration of status remains unless the judgment is paused or reversed on appeal."
+        },
+        {
+          "p": "**The Senate vote.** On 2 December 2026 the Senate voted on whether to take up S.J.Res. 213, a joint resolution to disapprove the DHS rule. The [official record of vote 285](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm) shows the motion was rejected, with 46 in favour and 52 against. The vote does not revive the rule, because the court's judgment was not affected."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "nav": "What to do now",
+      "h2": "What to do now if you plan to start in the USA in 2027",
+      "blocks": [
+        {
+          "p": "This order is our advice, based on the sources above:"
+        },
+        {
+          "ol": [
+            "Plan under duration of status. Choose your programme for its content and cost, not out of fear of a four-year limit that is not in force.",
+            "When you arrive, look at your I-94 record. Pennsylvania's notice says it should show \"D/S\" as the admit-until date. If it shows a calendar date, contact your university's international office, as Yale advises its own students.",
+            "Keep your status every term: follow your school's enrolment rules and make normal progress.",
+            "If you will need more time, speak to the international office well before the end date on your I-20. Do not send any form to USCIS because of this rule without asking the school first.",
+            "Read your university's immigration updates page again in mid-January 2027, when the time for an appeal ends by our count."
+          ]
+        },
+        {
+          "p": "For a student from Egypt, the Gulf, the Maghreb, Sudan or Nigeria, the judgment decides one thing: how long you may stay once you are admitted. It does not change how you get there. The visa interview, the fees, the proof of money and any restriction that applies to your nationality are separate rules and were not the subject of this case."
+        },
+        {
+          "p": "Kalem helps students apply to universities in the USA as a paid service (price on request), and the first consultation is free: [send us your certificate and grades](/en/contact-us/). We cannot promise an admission or a visa. You can also read [how we work](/en/why-register-with-us/), or compare two other changes for 2027: the [UK Graduate visa of 18 months](/en/blog/uk-graduate-visa-18-months-2027/) and [Canada's study permit cap](/en/blog/canada-study-permit-cap-2027/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is duration of status ending for F-1 students in 2027?",
+      "No, not under the rules in force on 30 December 2026. The DHS rule that would have replaced duration of status with a fixed stay of up to four years was cancelled by the US District Court for the District of Massachusetts on 16 November 2026 and never took effect. The government could still appeal."
+    ],
+    [
+      "Did the 4-year limit for F-1 students ever take effect?",
+      "No. The rule was due to start on 15 September 2026, but the court postponed it nationwide on 14 September 2026 and cancelled it completely on 16 November 2026. The international offices of Yale and the University of Pennsylvania both state that the rule never took effect."
+    ],
+    [
+      "What does D/S mean on an I-94?",
+      "D/S stands for duration of status. It means your permission to stay in the United States has no fixed end date: you may remain as long as you maintain your F-1 student status. After the programme, F-1 students generally have a 60-day grace period."
+    ],
+    [
+      "Can the fixed admission rule for F-1 students come back?",
+      "It could if a higher court pauses or reverses the judgment. By 14 December 2026 the government had not appealed the November judgment, according to the Presidents' Alliance, one of the organisations that brought the case. University offices note that filing an appeal would not by itself put the rule into effect."
+    ]
+  ],
+  "sources": [
+    [
+      "Federal Register: final rule on a fixed time period of admission (17 July 2026, 91 FR 44976)",
+      "Publication date, the 15 September 2026 effective date, the change from duration of status to a fixed period",
+      "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant"
+    ],
+    [
+      "US Senate: roll call vote 285, motion to proceed to S.J.Res. 213 (2 December 2026)",
+      "The resolution's subject, the result (rejected) and the count of 46 to 52",
+      "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm"
+    ],
+    [
+      "Yale OISS: elimination of duration of status, summary and FAQs (updated 17 November 2026)",
+      "The rule never took effect; I-20 end date or four years; 30-day grace period; existing rules still apply; I-94 advice",
+      "https://oiss.yale.edu/immigration/elimination-of-duration-of-status-summary-faqs"
+    ],
+    [
+      "Stanford Bechtel International Center: final rule vacated by federal court (17 November 2026)",
+      "The court, the judge, the rule set aside in its entirety as arbitrary and capricious; an appeal alone does not reinstate it",
+      "https://immigration.stanford.edu/news/duration-status-final-rule-vacated-federal-court"
+    ],
+    [
+      "University of Pennsylvania ISSS: federal court vacates the D/S final rule (16 November 2026)",
+      "The 14 and 30 September dates, D/S on the I-94, the 60-day grace period, ask the school before filing with USCIS",
+      "https://global.upenn.edu/isss/news-articles/immigration-policy-update-federal-court-vacates-duration-of-status-d-s-final-rule/"
+    ],
+    [
+      "University of Illinois ISSS: duration of status",
+      "How D/S works; the judge; the rule's limits on changing objectives, transfers and further degrees; what an I-539 extension needed",
+      "https://isss.illinois.edu/students/understanding-immigration-docs/ds/"
+    ],
+    [
+      "Purdue ISS: fixed period of admission (updated 18 November 2026)",
+      "Extensions by the school's designated official; four-year maximum; 60 days to file a notice of appeal",
+      "https://www.purdue.edu/gpp/iss/federal-updates/fixed-period-of-admission.html"
+    ],
+    [
+      "UC Berkeley International Office: elimination of duration of status for students",
+      "The I-539 application fee listed under the rule: $420 online or $470 on paper",
+      "https://internationaloffice.berkeley.edu/immigration/end-of-ds-students"
+    ],
+    [
+      "Presidents' Alliance: duration of status litigation (status of 14 December 2026)",
+      "No appeal of the November judgment yet; the joint status report of 14 December 2026; the 30 September appeal",
+      "https://www.presidentsalliance.org/duration-of-status-litigation/"
+    ],
+    [
+      "NAFSA: legal challenge to the final rule ending duration of status (updated 16 November 2026)",
+      "Two of the court's reasons; D/S remains unless the judgment is paused or reversed on appeal",
+      "https://www.nafsa.org/legal-defense-DS"
+    ]
+  ],
+  "related": [
+    "blog/canada-study-permit-cap-2027",
+    "blog/uk-graduate-visa-18-months-2027",
+    "why-register-with-us"
+  ]
+}

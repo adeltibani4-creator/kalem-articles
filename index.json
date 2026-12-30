@@ -30,6 +30,12 @@
             "slug": "germany-blocked-account-2027-amount",
             "date": "2026-12-29",
             "sha256": "3c4294b11a1e83166a71caae93d03acf74fca308e0004a79d80b833a1ebb2db3"
+        },
+        {
+            "file": "articles/2026-12-30-f-1-duration-of-status-2027-rule-cancelled.json",
+            "slug": "f-1-duration-of-status-2027-rule-cancelled",
+            "date": "2026-12-30",
+            "sha256": "fbf7a0292c2322c353d0ba6fa91702df19e72d63131565fd9a895bd0de55d87f"
         }
     ]
 }
