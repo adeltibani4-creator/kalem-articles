@@ -36,6 +36,12 @@
             "slug": "f-1-duration-of-status-2027-rule-cancelled",
             "date": "2026-12-30",
             "sha256": "fbf7a0292c2322c353d0ba6fa91702df19e72d63131565fd9a895bd0de55d87f"
+        },
+        {
+            "file": "articles/2026-12-31-study-in-georgia-international-students-2027.json",
+            "slug": "study-in-georgia-international-students-2027",
+            "date": "2026-12-31",
+            "sha256": "2f9be44c0b9ec66979e7f2cb89cc1340786962625b0584264ae12589f9bdee36"
         }
     ]
 }
