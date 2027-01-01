@@ -42,6 +42,12 @@
             "slug": "study-in-georgia-international-students-2027",
             "date": "2026-12-31",
             "sha256": "2f9be44c0b9ec66979e7f2cb89cc1340786962625b0584264ae12589f9bdee36"
+        },
+        {
+            "file": "articles/2027-01-01-study-in-poland-international-students-2027.json",
+            "slug": "study-in-poland-international-students-2027",
+            "date": "2027-01-01",
+            "sha256": "9fd04f87eae7311859ddeacbb0dbea9465b8346e0c1399a634b7477c4bf49247"
         }
     ]
 }
