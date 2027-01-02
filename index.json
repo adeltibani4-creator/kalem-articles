@@ -48,6 +48,12 @@
             "slug": "study-in-poland-international-students-2027",
             "date": "2027-01-01",
             "sha256": "9fd04f87eae7311859ddeacbb0dbea9465b8346e0c1399a634b7477c4bf49247"
+        },
+        {
+            "file": "articles/2027-01-02-australia-student-visa-fee-2027.json",
+            "slug": "australia-student-visa-fee-2027",
+            "date": "2027-01-02",
+            "sha256": "a22c571e5b6a99e5a79f1a5fc526c9bd21e4a38927cc788fbe3cc5d05eab6fc9"
         }
     ]
 }
